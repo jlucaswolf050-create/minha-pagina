@@ -1,0 +1,42 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    background-color: #BFE6FF;
+}
+
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#imagem-principal {
+    width: 65%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 8px;
+    }
+
+    #imagem-principal {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+}
